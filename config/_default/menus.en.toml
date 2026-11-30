@@ -22,7 +22,7 @@
 
 [[main]]
   name = "Vitae"
-  pageRef = "vitae"
+  url = "https://chai314.github.io/vitae/"
   weight = 20
 
 # I'm removing this from the published build.
